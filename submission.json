@@ -1,5 +1,6 @@
 {
- "team": "[team name]",
+ "team": "Jiachen Li, UT Austin",
+ "members": ["Jiachen Li"],
  "design": "filter-bank network with 4-bit float weights, fixed layers used once per bin",
  "category": "projection weights in latches, loaded through the configuration port; hidden layer and read-out fixed",
  "rtl": [
